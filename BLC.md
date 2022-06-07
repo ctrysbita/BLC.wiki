@@ -1,7 +1,3 @@
-# BLC
-
-A simple calculator constructed by Bison, Flex and LLVM.
-
 ## Abstract
 
 This report is mainly talking about how a simple calculator, which is built by using flex and bison, works and user instructions to use its functions in details. The explanation of the code, in order to tell the how the calcultor is designed, is included in this report as well.
